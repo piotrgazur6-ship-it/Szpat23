@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moja strona z Google AdSense</title>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6161067830156075"
+     crossorigin="anonymous"></script>
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--accent:#7c3aed;--text:#e6eef8}
+    html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#07102a 0%,#081428 100%);color:var(--text)}
+    .wrap{max-width:980px;margin:48px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    h1{margin:0;font-size:28px}
+    .card{background:rgba(255,255,255,0.02);padding:18px;border-radius:16px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    nav{margin-top:12px;display:flex;gap:12px}
+    .btn{padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#5b21b6);color:white;text-decoration:none}
+    main{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .content{min-height:320px}
+    .sidebar{position:relative}
+    footer{text-align:center;margin-top:28px;opacity:0.8;font-size:13px}
+    @media(max-width:860px){main{grid-template-columns:1fr} .sidebar{order:2}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4c1d95);"></div>
+      <div>
+        <h1>Twoja strona testowa</h1>
+        <div style="opacity:0.85;font-size:13px">Gotowa do połączenia z Google AdSense</div>
+      </div>
+    </header>
+
+    <nav>
+      <a class="btn" href="#">Start</a>
+      <a class="btn" href="#">O mnie</a>
+      <a class="btn" href="#">Kontakt</a>
+      <a class="btn" href="#privacy">Polityka prywatności</a>
+    </nav>
+
+    <main>
+      <section class="content card">
+        <h2>Witaj!</h2>
+        <p>To przykładowa treść Twojej strony. Reklama AdSense znajduje się poniżej 👇</p>
+        <ins class="adsbygoogle"
+            style="display:block"
+            data-ad-client="ca-pub-6161067830156075"
+            data-ad-slot="1234567890"
+            data-ad-format="auto"
+            data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        <p style="margin-top:14px">💡 Upewnij się, że masz aktywne konto i domenę dodaną w panelu AdSense.</p>
+      </section>
+
+      <aside class="sidebar card">
+        <h3>Instrukcja</h3>
+        <ol style="font-size:13px;line-height:1.5;margin:0;padding-left:18px">
+          <li>Zapisz plik jako <b>index.html</b>.</li>
+          <li>Wgraj go na swój hosting (np. Vercel, Netlify, InfinityFree).</li>
+          <li>W panelu AdSense dodaj adres tej strony i poczekaj na weryfikację.</li>
+          <li>Nie używaj adblocka ani trybu „Bez śledzenia”, gdy testujesz reklamy.</li>
+        </ol>
+      </aside>
+    </main>
+
+    <section class="card" id="privacy" style="margin-top:18px;padding:18px;">
+      <h2>Polityka prywatności i pliki cookies</h2>
+      <p>Twoja prywatność jest dla nas ważna. Ta strona korzysta z Google AdSense, co oznacza, że reklamy mogą wykorzystywać pliki cookies do wyświetlania spersonalizowanych treści.</p>
+      <p>Nie zbieramy danych osobowych w inny sposób niż przez Google AdSense. Możesz zarządzać ustawieniami reklam i cookies w panelu Google.</p>
+      <p>Więcej informacji: <a href="https://policies.google.com/technologies/ads" target="_blank">https://policies.google.com/technologies/ads</a></p>
+    </section>
+
+    <footer class="card">Gotowe ✅ Twoja strona z kodem Google AdSense działa.</footer>
+  </div>
+</body>
+</html>
